@@ -3,7 +3,7 @@
 This project analyzes sales data to identify the most popular products per zip code and the top-performing stores.
 
 ## Files Included
-- `data.xlsx` – Excel dataset containing sales information
+- `finance_liquor_sales.csv` – Excel dataset containing sales information
 - `python_assignment.py` – Python script used for data analysis and visualization
 - `matplot_scatter.png`, `seaborn_bar.png` – Images generated from the analysis (scatter plot, bar chart)
 
@@ -24,3 +24,4 @@ The goal of this project is to analyze sales data from 2016 to 2019 and visualiz
 2. Install required libraries:
    ```bash
    pip install pandas matplotlib seaborn
+
